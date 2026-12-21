@@ -1,5 +1,5 @@
 
-# Hi! 👋 I'm Kalent
+# Hi! 👋 I'm Kalent, Incoming SWE Intern @AssurityTrustedSolutions
 
 **Business Analytics & Economics @ NUS**, Singapore. Currently an **Open Source Software Engineer @ Mojaloop** and **Product Associate @ NUS Developer Group**.
 
